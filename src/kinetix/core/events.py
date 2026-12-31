@@ -42,15 +42,15 @@ class ToolCallRequestedEvent(BaseEvent):
 class ApprovalRequiredEvent(BaseEvent):
      """A tool operation requiring explicit approval."""
 
-    event_type: Literal["approval_required"] = "approval_required"
+     event_type: Literal["approval_required"] = "approval_required"
 
-    call_id: str
+     call_id: str
 
-    tool_name: str
+     tool_name: str
 
-    description: str
+     description: str
 
-    diff_preview: str | None = None
+     diff_preview: str | None = None
 
 class ToolResultEvent(BaseEvent):
     """The result of a tool execution."""
